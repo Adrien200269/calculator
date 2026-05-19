@@ -8,7 +8,7 @@ class App extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Calculator',
-      home: const CalculatorScreen(),
+      home: const CalculatorScreen(),debugShowCheckedModeBanner: false,
     );
   }
 }
